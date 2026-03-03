@@ -1,0 +1,4 @@
+*.pln filter=lfs diff=lfs merge=lfs -text
+*.bpn filter=lfs diff=lfs merge=lfs -text
+*.bpn.bpn filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
